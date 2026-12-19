@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T21:38:22.315Z",
+  "updated_at": "2026-12-19T00:53:41.363Z",
   "location": "Mahibadhoo, Maale, Maldives",
-  "temperature_c": 27.7,
+  "temperature_c": 27.6,
   "condition": {
-    "code": 1009,
-    "text": "Overcast"
+    "code": 1003,
+    "text": "Partly Cloudy"
   },
   "is_day": 0,
   "sunrise": "06:08",
