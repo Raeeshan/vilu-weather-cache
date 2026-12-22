@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-22T18:02:13.725Z",
+  "updated_at": "2026-12-22T23:17:04.062Z",
   "location": "Mahibadhoo, Maale, Maldives",
-  "temperature_c": 27.9,
+  "temperature_c": 27.6,
   "condition": {
     "code": 1063,
     "text": "Patchy rain nearby"
   },
   "is_day": 0,
-  "sunrise": "06:09",
-  "sunset": "18:03",
+  "sunrise": "06:10",
+  "sunset": "18:04",
   "forecast": [
-    {
-      "date": "2026-12-22",
-      "max_c": 28.1,
-      "min_c": 27.7,
-      "condition": {
-        "code": 1063,
-        "text": "Patchy rain nearby"
-      }
-    },
     {
       "date": "2026-12-23",
       "max_c": 28,
-      "min_c": 27.3,
+      "min_c": 27.6,
       "condition": {
-        "code": 1063,
-        "text": "Patchy rain nearby"
+        "code": 1000,
+        "text": "Sunny"
       }
     },
     {
       "date": "2026-12-24",
       "max_c": 28.1,
-      "min_c": 27.2,
+      "min_c": 27.4,
+      "condition": {
+        "code": 1000,
+        "text": "Sunny"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "max_c": 28.1,
+      "min_c": 27.4,
       "condition": {
         "code": 1063,
         "text": "Patchy rain nearby"
